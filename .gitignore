@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment files — never commit these
+.env
+.env.local
+
+# Next.js build output
+.next/
+out/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# DynamoDB local data
+dynamodb-data/
